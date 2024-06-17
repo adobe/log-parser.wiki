@@ -10,6 +10,7 @@ We also need to tweak this with the amount of data being detected:
 * Stored entries
 
 We will document our findings in this page for reference. Please share your experiences with us so we can update this documents:
+
 | Use Case | Number of Files Parsed | Total Size of Files | Size/Number Ratio | Found Data | Stored Entries | Duration |
-| -------- | ---------------------- | ------------------- | ----------------- | ---------- | -------------- | -------- |
-| Case 1.  | 986                    | 507Mb               | 0,5Mb/file        | 32430      | 208            | 21s |   
+| -------- | ---------------------- | ------------------- | ----------------- | ---------- | -------------- |----------|
+| Case 1.  | 986                    | 507Mb               | 0,5Mb/file        | 32430      | 208            | 21s      |   
